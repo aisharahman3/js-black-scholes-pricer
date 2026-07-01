@@ -1,0 +1,19 @@
+{
+  "name": "black-scholes-pricer",
+  "version": "2.1.3",
+  "author": "Victor Amaya",
+  "description": "European option pricing and Greeks under the Black-Scholes-Merton model.",
+  "license": "ISC",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "keywords": [
+    "black-scholes",
+    "options",
+    "greeks",
+    "quantitative-finance",
+    "derivatives"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
